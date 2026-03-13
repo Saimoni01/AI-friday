@@ -1,0 +1,2 @@
+# AI-friday
+An hackathon
